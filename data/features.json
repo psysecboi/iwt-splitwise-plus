@@ -1,0 +1,8 @@
+{
+  "features": [
+    {"title":"Groups","desc":"Create groups for trips, events, and shared expenses."},
+    {"title":"Flexible Splits","desc":"Equal, percentage, or custom shares per person."},
+    {"title":"Settle Up","desc":"Mark transactions paid and update wallets instantly."},
+    {"title":"Charts & Trends","desc":"Visualize your spending with interactive charts."}
+  ]
+}

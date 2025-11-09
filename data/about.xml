@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<about>
+  <section>
+    <title>Splitwise Plus</title>
+    <body>Splitwise Plus is a demo expense sharing app built with PHP, MySQL and plain JavaScript. It demonstrates groups, flexible splitting and realtime-like dashboard updates.</body>
+  </section>
+</about>
